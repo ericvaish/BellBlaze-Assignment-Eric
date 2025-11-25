@@ -1,0 +1,161 @@
+VIDEO DUBBING & CAPTION GENERATION SYSTEM
+=========================================
+Architecture Document
+
+1. SYSTEM OVERVIEW
+------------------
+This system provides an end-to-end automated pipeline for video dubbing
+and caption generation. It takes a video as input and outputs a dubbed 
+video with synchronized audio and captions in a target language.
+
+2. ARCHITECTURE DIAGRAM
+-----------------------
+
++-------------+     +------------------+     +---------------+
+|   INPUT     | --> |  AUDIO EXTRACT   | --> |  LANGUAGE     |
+|   VIDEO     |     |  (MoviePy)       |     |  DETECTION    |
++-------------+     +------------------+     |  (Whisper)    |
+                                             +-------+-------+
+                                                     |
+                                                     v
++------------------+     +---------------+     +---------------+
+|  TRANSCRIPTION   | <-- |   DETECTED    |     |   SOURCE      |
+|  (Whisper)       |     |   LANGUAGE    |     |   LANG CODE   |
++--------+---------+     +---------------+     +---------------+
+         |
+         v
++------------------+     +---------------+
+|  TRANSLATION     | --> |  TRANSLATED   |
+|  (Google Trans)  |     |  SEGMENTS     |
++--------+---------+     +-------+-------+
+         |                       |
+         v                       v
++------------------+     +---------------+
+|  TTS GENERATION  |     |   CAPTION     |
+|  (Edge-TTS)      |     |   CREATION    |
++--------+---------+     +-------+-------+
+         |                       |
+         v                       v
++------------------+     +---------------+
+|  DUBBED AUDIO    |     |  SUBTITLE     |
+|  (.mp3)          |     |  FILE (.srt)  |
++--------+---------+     +-------+-------+
+         |                       |
+         +----------+------------+
+                    |
+                    v
+           +------------------+
+           |  VIDEO MERGER    |
+           |  (FFmpeg)        |
+           +--------+---------+
+                    |
+                    v
+           +------------------+
+           |  OUTPUT VIDEO    |
+           |  (dubbed + subs) |
+           +------------------+
+
+
+3. COMPONENT DETAILS
+--------------------
+
+3.1 Language Detection (language_detector.py)
+    - Uses OpenAI Whisper model for automatic language detection
+    - Extracts audio from video using MoviePy
+    - Returns ISO 639-1 language code (e.g., 'en', 'hi', 'es')
+
+3.2 Speech-to-Text Transcription (transcriber.py)
+    - Uses OpenAI Whisper for accurate speech recognition
+    - Generates word-level timestamps for synchronization
+    - Outputs JSON with segments containing start/end times and text
+
+3.3 Translation (translator.py)
+    - Uses Google Translate via deep-translator library
+    - Preserves original timestamps for caption sync
+    - Outputs translated segments with timing metadata
+
+3.4 Text-to-Speech (tts_generator.py)
+    - Uses Microsoft Edge TTS (edge-tts) for natural voices
+    - Supports 30+ languages with neural voices
+    - Generates MP3 audio output
+
+3.5 Caption Creation (caption_generator.py)
+    - Creates SRT format subtitle files
+    - Uses timestamps from original transcription
+    - Supports VTT format as alternative
+
+3.6 Video Merger (video_merger.py)
+    - Primary: FFmpeg for audio replacement and subtitle burn-in
+    - Fallback: MoviePy for basic audio replacement
+    - Outputs MP4 with H.264 video and AAC audio
+
+
+4. DATA FLOW
+------------
+Input Video (.mp4, .avi, etc.)
+    |
+    +--> Audio Extraction --> Language Detection
+    |                              |
+    |                              v
+    +--> Audio Extraction --> Transcription (JSON with timestamps)
+                                   |
+                                   v
+                              Translation (JSON with timestamps)
+                                   |
+                    +--------------+---------------+
+                    |                              |
+                    v                              v
+              TTS Audio (.mp3)             Subtitles (.srt)
+                    |                              |
+                    +-------------+----------------+
+                                  |
+                                  v
+                    Original Video + Dubbed Audio + Subtitles
+                                  |
+                                  v
+                         Final Output Video (.mp4)
+
+
+5. SUPPORTED LANGUAGES
+----------------------
+Source: Auto-detected (100+ languages via Whisper)
+
+Target Languages (TTS Available):
+- English (en)     - Spanish (es)      - French (fr)
+- German (de)      - Italian (it)      - Portuguese (pt)
+- Russian (ru)     - Japanese (ja)     - Korean (ko)
+- Chinese (zh)     - Hindi (hi)        - Arabic (ar)
+- Tamil (ta)       - Telugu (te)       - Gujarati (gu)
+- Marathi (mr)     - Bengali (bn)      - Malayalam (ml)
+- Kannada (kn)     - Punjabi (pa)      - Turkish (tr)
+- Polish (pl)      - Dutch (nl)        - Swedish (sv)
+- Danish (da)      - Norwegian (no)    - Finnish (fi)
+- Czech (cs)       - Greek (el)        - Hebrew (he)
+- Thai (th)        - Vietnamese (vi)   - Indonesian (id)
+- Malay (ms)       - Ukrainian (uk)
+
+
+6. DEPENDENCIES
+---------------
+- openai-whisper: Speech recognition and language detection
+- moviepy: Video/audio manipulation
+- deep-translator: Google Translate API wrapper
+- edge-tts: Microsoft Edge neural TTS
+- ffmpeg: Video processing (system dependency)
+
+
+7. LIMITATIONS
+--------------
+- TTS voice cloning not implemented (uses predefined voices)
+- Single speaker assumption (no diarization)
+- Subtitle timing based on original speech timing
+- Requires FFmpeg installed on system for subtitle burn-in
+
+
+8. FUTURE ENHANCEMENTS
+----------------------
+- Voice cloning for speaker preservation
+- Multi-speaker identification and dubbing
+- Lip-sync adjustment
+- Real-time streaming support
+

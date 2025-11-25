@@ -1,0 +1,7 @@
+# Output artifacts will be generated here:
+# - Transcription JSON files
+# - Translation JSON files  
+# - Dubbed audio MP3 files
+# - Subtitle SRT files
+# - Final dubbed video MP4 files
+

@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:04,200
+Hola, soy Stanley, me especializo en informática en Stanford, hice diversión e ingeniería en Facebook.
+
+2
+00:00:04,799 --> 00:00:08,359
+Hola, soy Andy, también soy estudiante de informática en Stanford e hice ingeniería de plataformas en Facebook.
+
+3
+00:00:08,740 --> 00:00:12,099
+Soy Evan, estuve en el equipo fundador de Vivo, el servicio de vídeos musicales.
+
+4
+00:00:12,580 --> 00:00:14,580
+Y yo soy Tony, fui editor de productos en Square.
+
+5
+00:00:15,400 --> 00:00:19,640
+Y nosotros cuatro nos reunimos hace unos seis meses para trabajar en software para propietarios de pequeñas empresas.
+
+6
+00:00:20,059 --> 00:00:23,980
+Pero al principio no teníamos ninguna necesidad, así que simplemente salimos y hablamos con todos los propietarios de pequeñas empresas que pudimos encontrar.
+
+7
+00:00:23,980 --> 00:00:30,339
+Después de más de cien entrevistas, nos encontramos con un problema realmente interesante con los restaurantes de pequeñas empresas en una zona como Palo Alto.
+
+8
+00:00:30,820 --> 00:00:36,479
+Sí, resulta que los restaurantes en Palo Alto no hacen entregas a domicilio aunque realmente quieran hacerlo, pero no pueden permitírselo.
+
+9
+00:00:36,500 --> 00:00:41,939
+Pero sus consumidores lo anhelan, pero los lugares que aman simplemente no pueden ofrecerlo.
+
+10
+00:00:42,640 --> 00:00:48,020
+Y también descubrimos a estos conductores de reparto que tenían mucho tiempo libre y todos querían dinero extra durante ese tiempo de inactividad.
+
+11
+00:00:48,020 --> 00:00:52,280
+Y fue entonces cuando creamos un producto inicial, Palo AltoDelivery.com.
+
+12
+00:00:52,939 --> 00:01:00,060
+Y cómo funcionó es que el cliente va al sitio web y realiza un pedido en línea que se envía automáticamente al restaurante.
+
+13
+00:01:00,520 --> 00:01:10,280
+Y luego nosotros, como despachadores, con algunos algoritmos de enrutamiento y procesamiento por lotes bastante claros donde enviaría a los conductores de manera eficiente para hacer llegar los pedidos a los clientes en un momento realmente rápido.
+
+14
+00:01:10,540 --> 00:01:13,599
+Sí, y los cuatro empezamos como conductores de reparto.
+
+15
+00:01:14,420 --> 00:01:16,920
+Y con el tiempo contratamos más a medida que crecimos.
+
+16
+00:01:16,920 --> 00:01:24,340
+Y en nuestro primer mes de lanzamiento, sin mucho marketing, obtuvimos más de 150 clientes de pago en el área de Palo Alto, lo cual fue realmente asombroso.
+
+17
+00:01:25,079 --> 00:01:27,500
+Y a partir de eso generamos más de $10,000 en ventas.
+

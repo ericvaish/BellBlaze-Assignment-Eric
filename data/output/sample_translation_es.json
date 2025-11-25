@@ -1,0 +1,126 @@
+{
+  "source_language": "en",
+  "target_language": "es",
+  "full_text": "Hola, soy Stanley, me especializo en informática en Stanford, hice diversión e ingeniería en Facebook. Hola, soy Andy, también soy estudiante de informática en Stanford e hice ingeniería de plataformas en Facebook. Soy Evan, estuve en el equipo fundador de Vivo, el servicio de vídeos musicales. Y yo soy Tony, fui editor de productos en Square. Y nosotros cuatro nos reunimos hace unos seis meses para trabajar en software para propietarios de pequeñas empresas. Pero al principio no teníamos ninguna necesidad, así que simplemente salimos y hablamos con todos los propietarios de pequeñas empresas que pudimos encontrar. Después de más de cien entrevistas, nos encontramos con un problema realmente interesante con los restaurantes de pequeñas empresas en una zona como Palo Alto. Sí, resulta que los restaurantes en Palo Alto no hacen entregas a domicilio aunque realmente quieran hacerlo, pero no pueden permitírselo. Pero sus consumidores lo anhelan, pero los lugares que aman simplemente no pueden ofrecerlo. Y también descubrimos a estos conductores de reparto que tenían mucho tiempo libre y todos querían dinero extra durante ese tiempo de inactividad. Y fue entonces cuando creamos un producto inicial, Palo AltoDelivery.com. Y cómo funcionó es que el cliente va al sitio web y realiza un pedido en línea que se envía automáticamente al restaurante. Y luego nosotros, como despachadores, con algunos algoritmos de enrutamiento y procesamiento por lotes bastante claros donde enviaría a los conductores de manera eficiente para hacer llegar los pedidos a los clientes en un momento realmente rápido. Sí, y los cuatro empezamos como conductores de reparto. Y con el tiempo contratamos más a medida que crecimos. Y en nuestro primer mes de lanzamiento, sin mucho marketing, obtuvimos más de 150 clientes de pago en el área de Palo Alto, lo cual fue realmente asombroso. Y a partir de eso generamos más de $10,000 en ventas.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.2,
+      "original_text": "Hey I'm Stanley, I'm a Stanford CS major, I did fun and engineering at Facebook.",
+      "translated_text": "Hola, soy Stanley, me especializo en informática en Stanford, hice diversión e ingeniería en Facebook."
+    },
+    {
+      "id": 1,
+      "start": 4.8,
+      "end": 8.36,
+      "original_text": "Hey I'm Andy, I'm also a Stanford CS major and I did platform engineering at Facebook.",
+      "translated_text": "Hola, soy Andy, también soy estudiante de informática en Stanford e hice ingeniería de plataformas en Facebook."
+    },
+    {
+      "id": 2,
+      "start": 8.74,
+      "end": 12.1,
+      "original_text": "I'm Evan, I was on the founding team of Vivo, the music video service.",
+      "translated_text": "Soy Evan, estuve en el equipo fundador de Vivo, el servicio de vídeos musicales."
+    },
+    {
+      "id": 3,
+      "start": 12.58,
+      "end": 14.58,
+      "original_text": "And I'm Tony, I was a product editor at Square.",
+      "translated_text": "Y yo soy Tony, fui editor de productos en Square."
+    },
+    {
+      "id": 4,
+      "start": 15.4,
+      "end": 19.64,
+      "original_text": "And the four of us came together about six months ago to work on software for small business owners.",
+      "translated_text": "Y nosotros cuatro nos reunimos hace unos seis meses para trabajar en software para propietarios de pequeñas empresas."
+    },
+    {
+      "id": 5,
+      "start": 20.06,
+      "end": 23.98,
+      "original_text": "But we didn't have a need at first so we just went out and talked to all the small business owners we could find.",
+      "translated_text": "Pero al principio no teníamos ninguna necesidad, así que simplemente salimos y hablamos con todos los propietarios de pequeñas empresas que pudimos encontrar."
+    },
+    {
+      "id": 6,
+      "start": 23.98,
+      "end": 30.34,
+      "original_text": "After over a hundred interviews we came across a really interesting problem with small business restaurants in an area like this Palo Alto.",
+      "translated_text": "Después de más de cien entrevistas, nos encontramos con un problema realmente interesante con los restaurantes de pequeñas empresas en una zona como Palo Alto."
+    },
+    {
+      "id": 7,
+      "start": 30.82,
+      "end": 36.48,
+      "original_text": "Yeah so it turns out restaurants in Palo Alto don't deliver even though they really want to but they can't afford it.",
+      "translated_text": "Sí, resulta que los restaurantes en Palo Alto no hacen entregas a domicilio aunque realmente quieran hacerlo, pero no pueden permitírselo."
+    },
+    {
+      "id": 8,
+      "start": 36.5,
+      "end": 41.94,
+      "original_text": "But their consumers are craving for it but the places that the consumers love just can't deliver.",
+      "translated_text": "Pero sus consumidores lo anhelan, pero los lugares que aman simplemente no pueden ofrecerlo."
+    },
+    {
+      "id": 9,
+      "start": 42.64,
+      "end": 48.02,
+      "original_text": "And we also found out about these delivery drivers who had a ton of spare time and they all wanted an extra cash during that downtime.",
+      "translated_text": "Y también descubrimos a estos conductores de reparto que tenían mucho tiempo libre y todos querían dinero extra durante ese tiempo de inactividad."
+    },
+    {
+      "id": 10,
+      "start": 48.02,
+      "end": 52.28,
+      "original_text": "And so that's when we built an initial product, Palo AltoDelivery.com.",
+      "translated_text": "Y fue entonces cuando creamos un producto inicial, Palo AltoDelivery.com."
+    },
+    {
+      "id": 11,
+      "start": 52.94,
+      "end": 60.06,
+      "original_text": "And how it worked is the customer goes to the website and places it online order that gets automatically sent to the restaurant.",
+      "translated_text": "Y cómo funcionó es que el cliente va al sitio web y realiza un pedido en línea que se envía automáticamente al restaurante."
+    },
+    {
+      "id": 12,
+      "start": 60.52,
+      "end": 70.28,
+      "original_text": "And then we as a dispatchers with some pretty neat routing and batching algorithms where I would send the drivers efficiently to get the orders to the customers at a really fast time.",
+      "translated_text": "Y luego nosotros, como despachadores, con algunos algoritmos de enrutamiento y procesamiento por lotes bastante claros donde enviaría a los conductores de manera eficiente para hacer llegar los pedidos a los clientes en un momento realmente rápido."
+    },
+    {
+      "id": 13,
+      "start": 70.54,
+      "end": 73.6,
+      "original_text": "Yeah and the four of us actually started off as delivery drivers.",
+      "translated_text": "Sí, y los cuatro empezamos como conductores de reparto."
+    },
+    {
+      "id": 14,
+      "start": 74.42,
+      "end": 76.92,
+      "original_text": "And over time we hired more as we grew.",
+      "translated_text": "Y con el tiempo contratamos más a medida que crecimos."
+    },
+    {
+      "id": 15,
+      "start": 76.92,
+      "end": 84.34,
+      "original_text": "And in our first month of launch with not much marketing we got over 150 paying customers in the Palo Alto area which was really awesome.",
+      "translated_text": "Y en nuestro primer mes de lanzamiento, sin mucho marketing, obtuvimos más de 150 clientes de pago en el área de Palo Alto, lo cual fue realmente asombroso."
+    },
+    {
+      "id": 16,
+      "start": 85.08,
+      "end": 87.5,
+      "original_text": "And from that we generated over $10,000 in sales.",
+      "translated_text": "Y a partir de eso generamos más de $10,000 en ventas."
+    }
+  ]
+}

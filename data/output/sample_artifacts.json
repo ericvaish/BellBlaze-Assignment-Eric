@@ -1,0 +1,8 @@
+{
+  "source_language": "en",
+  "transcription": "../data/output/sample_transcription.json",
+  "translation": "../data/output/sample_translation_es.json",
+  "dubbed_audio": "../data/output/sample_dubbed_es.mp3",
+  "subtitles": "../data/output/sample_subtitles_es.srt",
+  "final_video": "../data/output/sample_dubbed_es.mp4"
+}

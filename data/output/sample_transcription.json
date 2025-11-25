@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "full_text": " Hey I'm Stanley, I'm a Stanford CS major, I did fun and engineering at Facebook. Hey I'm Andy, I'm also a Stanford CS major and I did platform engineering at Facebook. I'm Evan, I was on the founding team of Vivo, the music video service. And I'm Tony, I was a product editor at Square. And the four of us came together about six months ago to work on software for small business owners. But we didn't have a need at first so we just went out and talked to all the small business owners we could find. After over a hundred interviews we came across a really interesting problem with small business restaurants in an area like this Palo Alto. Yeah so it turns out restaurants in Palo Alto don't deliver even though they really want to but they can't afford it. But their consumers are craving for it but the places that the consumers love just can't deliver. And we also found out about these delivery drivers who had a ton of spare time and they all wanted an extra cash during that downtime. And so that's when we built an initial product, Palo AltoDelivery.com. And how it worked is the customer goes to the website and places it online order that gets automatically sent to the restaurant. And then we as a dispatchers with some pretty neat routing and batching algorithms where I would send the drivers efficiently to get the orders to the customers at a really fast time. Yeah and the four of us actually started off as delivery drivers. And over time we hired more as we grew. And in our first month of launch with not much marketing we got over 150 paying customers in the Palo Alto area which was really awesome. And from that we generated over $10,000 in sales.",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Hey I'm Stanley, I'm a Stanford CS major, I did fun and engineering at Facebook."
+    },
+    {
+      "id": 1,
+      "start": 4.8,
+      "end": 8.36,
+      "text": "Hey I'm Andy, I'm also a Stanford CS major and I did platform engineering at Facebook."
+    },
+    {
+      "id": 2,
+      "start": 8.74,
+      "end": 12.1,
+      "text": "I'm Evan, I was on the founding team of Vivo, the music video service."
+    },
+    {
+      "id": 3,
+      "start": 12.58,
+      "end": 14.58,
+      "text": "And I'm Tony, I was a product editor at Square."
+    },
+    {
+      "id": 4,
+      "start": 15.4,
+      "end": 19.64,
+      "text": "And the four of us came together about six months ago to work on software for small business owners."
+    },
+    {
+      "id": 5,
+      "start": 20.06,
+      "end": 23.98,
+      "text": "But we didn't have a need at first so we just went out and talked to all the small business owners we could find."
+    },
+    {
+      "id": 6,
+      "start": 23.98,
+      "end": 30.34,
+      "text": "After over a hundred interviews we came across a really interesting problem with small business restaurants in an area like this Palo Alto."
+    },
+    {
+      "id": 7,
+      "start": 30.82,
+      "end": 36.48,
+      "text": "Yeah so it turns out restaurants in Palo Alto don't deliver even though they really want to but they can't afford it."
+    },
+    {
+      "id": 8,
+      "start": 36.5,
+      "end": 41.94,
+      "text": "But their consumers are craving for it but the places that the consumers love just can't deliver."
+    },
+    {
+      "id": 9,
+      "start": 42.64,
+      "end": 48.02,
+      "text": "And we also found out about these delivery drivers who had a ton of spare time and they all wanted an extra cash during that downtime."
+    },
+    {
+      "id": 10,
+      "start": 48.02,
+      "end": 52.28,
+      "text": "And so that's when we built an initial product, Palo AltoDelivery.com."
+    },
+    {
+      "id": 11,
+      "start": 52.94,
+      "end": 60.06,
+      "text": "And how it worked is the customer goes to the website and places it online order that gets automatically sent to the restaurant."
+    },
+    {
+      "id": 12,
+      "start": 60.52,
+      "end": 70.28,
+      "text": "And then we as a dispatchers with some pretty neat routing and batching algorithms where I would send the drivers efficiently to get the orders to the customers at a really fast time."
+    },
+    {
+      "id": 13,
+      "start": 70.54,
+      "end": 73.6,
+      "text": "Yeah and the four of us actually started off as delivery drivers."
+    },
+    {
+      "id": 14,
+      "start": 74.42,
+      "end": 76.92,
+      "text": "And over time we hired more as we grew."
+    },
+    {
+      "id": 15,
+      "start": 76.92,
+      "end": 84.34,
+      "text": "And in our first month of launch with not much marketing we got over 150 paying customers in the Palo Alto area which was really awesome."
+    },
+    {
+      "id": 16,
+      "start": 85.08,
+      "end": 87.5,
+      "text": "And from that we generated over $10,000 in sales."
+    }
+  ]
+}
